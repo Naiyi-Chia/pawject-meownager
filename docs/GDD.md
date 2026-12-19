@@ -56,9 +56,9 @@ No prior PMP knowledge should be required.
 Approximate communication split:
 
 - 80% in-world language / everyday project language.
-- 20% formal PMP terminology in optional **PMP Lens**.
+- 20% professional terminology in context, including the optional **PMP Lens**.
 
-Do not name primary actions with jargon.
+Use everyday language for dialogue and primary actions. Pair a relevant term with its practical meaning on a tool, document or indicator. For example, a document can read “Change Log（變更紀錄）” while the action says 「查一下上次改了哪些需求」. Players can choose without knowing the term.
 
 | Formal concept | In-game wording |
 |---|---|
@@ -252,7 +252,7 @@ Game-first:
 - meter shifts,
 - world response.
 
-Avoid giant “Wrong Answer” banners.
+Follow the in-world reaction with a brief concept cue where relevant. Players can continue immediately. Keep the consequences of a Practical Shortcut in the story, including any early signs a player might notice. Avoid right/wrong banners and spoilers.
 
 ### PMP Lens
 
@@ -267,7 +267,7 @@ May explain:
 - practical shortcut logic,
 - formal PMP concept.
 
-It may analyze all options.
+It may analyze all options using the evidence available at the time. Once a consequence surfaces, connect it to the earlier choice in the review. See the [PMP Lens example](PMP_MAPPING.md#pmp-lens-rules).
 
 ## 13. Scoring Philosophy
 
