@@ -222,7 +222,29 @@ Do not simply count wrong answers.
 
 ### Purpose
 
-Translate the game event into formal PM learning.
+Help the player give a name to a decision they just made. Let the story show its consequences.
+
+### How to present a concept
+
+- Before the decision, use plain language for dialogue and choices. Pair a professional term with a plain-language description on a relevant document, tool or indicator.
+- After the decision, show the world's response and a short concept cue. A player can keep playing without opening the Lens.
+- In the optional Lens, explain the trade-off using only the information available so far. Save the connection to a later consequence for when the player has evidence of it.
+
+### Example — Sponsor pressure
+
+Illustrative copy for the [existing story chain](SCENARIO_01_HOMECOMING.md#sponsor-pressure-event). The later line applies only if the run supports it.
+
+| Moment | What the player sees |
+|---|---|
+| Choice | 「可以，我要求團隊追回。」 |
+| Immediate benefit | Sponsor relaxes. 「太好了，我可以照原定日期回覆大家。」 |
+| Early clue | The engineering cat starts to speak, then folds the test notes back into a pocket. |
+| Brief cue | 心理安全感（Psychological Safety） · 團隊能放心說出壞消息嗎？ |
+| Optional Lens | 「主管拿到了明確的答覆。你知道大家已經連續加班兩週，但還沒確認今晚的測試準備好了沒。」 |
+| Later, if a concern went unreported | 「你都跟主管說趕得上了。我怕一開口大家又要加班，就先自己試了兩天。」 |
+| Review after that disclosure | 「當時你還不知道測試結果。現在工程貓說出了晚回報的原因。下次承諾日期前，你可以先問『哪一項測試最讓你不放心？』」 |
+
+Keep the quality of the original judgment separate from the eventual launch outcome.
 
 ### Can include
 

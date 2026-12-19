@@ -23,10 +23,12 @@ Creates a bridge between real-world experience and formal project-management fra
 ## Cat-first, PMP-second
 
 ### Decision
-Normal gameplay uses plain project language. Formal terminology lives primarily in optional PMP Lens.
+**2026-12-19 · Learning through play** ([#30](https://github.com/Naiyi-Chia/pawject-meownager/issues/30))
+
+Keep dialogue and choices in everyday language. Name relevant PMP concepts on the tools, documents and indicators players use. Pair a brief concept cue with the in-world response and leave the detailed reasoning in the optional [PMP Lens](PMP_MAPPING.md#pmp-lens-rules).
 
 ### Why
-Avoid turning the game into a disguised exam bank.
+Players can connect a professional term to something they just did. A shortcut can win the Sponsor's confidence today while making bad news harder to hear later. Let players discover that cost through the story and reflect on it when evidence emerges.
 
 ## Full-project simulator
 
